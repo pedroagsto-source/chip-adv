@@ -1,0 +1,654 @@
+{
+ "fps": 30,
+ "total": 947,
+ "chunks": [
+  {
+   "i": 0,
+   "from": 34,
+   "start": 0,
+   "dur": 50,
+   "words": [
+    {
+     "w": "ADVOGADO",
+     "s": 2,
+     "e": 16,
+     "k": false
+    },
+    {
+     "w": "DEIXA",
+     "s": 16,
+     "e": 25,
+     "k": false
+    },
+    {
+     "w": "EU",
+     "s": 25,
+     "e": 31,
+     "k": false
+    },
+    {
+     "w": "TE",
+     "s": 31,
+     "e": 34,
+     "k": false
+    },
+    {
+     "w": "FALAR",
+     "s": 34,
+     "e": 42,
+     "k": false
+    },
+    {
+     "w": "UMA",
+     "s": 42,
+     "e": 48,
+     "k": false
+    }
+   ],
+   "text": "ADVOGADO DEIXA EU TE FALAR UMA"
+  },
+  {
+   "i": 1,
+   "from": 96,
+   "start": 50,
+   "dur": 143,
+   "words": [
+    {
+     "w": "TEM",
+     "s": 2,
+     "e": 6,
+     "k": false
+    },
+    {
+     "w": "MUITA",
+     "s": 6,
+     "e": 17,
+     "k": false
+    },
+    {
+     "w": "GENTE",
+     "s": 17,
+     "e": 26,
+     "k": false
+    },
+    {
+     "w": "VENDENDO",
+     "s": 26,
+     "e": 39,
+     "k": false
+    },
+    {
+     "w": "CURSO",
+     "s": 39,
+     "e": 47,
+     "k": false
+    },
+    {
+     "w": "DE",
+     "s": 47,
+     "e": 51,
+     "k": false
+    },
+    {
+     "w": "COMO",
+     "s": 51,
+     "e": 59,
+     "k": false
+    },
+    {
+     "w": "EDITAR",
+     "s": 59,
+     "e": 71,
+     "k": false
+    },
+    {
+     "w": "PELO",
+     "s": 71,
+     "e": 78,
+     "k": false
+    },
+    {
+     "w": "CLAUDE",
+     "s": 78,
+     "e": 88,
+     "k": false
+    },
+    {
+     "w": "DE",
+     "s": 88,
+     "e": 91,
+     "k": false
+    },
+    {
+     "w": "COMO",
+     "s": 91,
+     "e": 99,
+     "k": false
+    },
+    {
+     "w": "FAZER",
+     "s": 99,
+     "e": 108,
+     "k": false
+    },
+    {
+     "w": "AS",
+     "s": 108,
+     "e": 112,
+     "k": false
+    },
+    {
+     "w": "COISAS",
+     "s": 112,
+     "e": 123,
+     "k": false
+    },
+    {
+     "w": "PELO",
+     "s": 123,
+     "e": 131,
+     "k": false
+    },
+    {
+     "w": "CLAUDE",
+     "s": 131,
+     "e": 140,
+     "k": false
+    }
+   ],
+   "text": "TEM MUITA GENTE VENDENDO CURSO DE COMO EDITAR PELO CLAUDE DE COMO FAZER AS COISAS PELO CLAUDE"
+  },
+  {
+   "i": 2,
+   "from": 246,
+   "start": 193,
+   "dur": 159,
+   "words": [
+    {
+     "w": "ESTÁ",
+     "s": 2,
+     "e": 11,
+     "k": false
+    },
+    {
+     "w": "EXPLICANDO",
+     "s": 11,
+     "e": 32,
+     "k": false
+    },
+    {
+     "w": "COMO",
+     "s": 32,
+     "e": 41,
+     "k": false
+    },
+    {
+     "w": "SE",
+     "s": 41,
+     "e": 46,
+     "k": false
+    },
+    {
+     "w": "FOSSE",
+     "s": 46,
+     "e": 56,
+     "k": false
+    },
+    {
+     "w": "PARA",
+     "s": 56,
+     "e": 65,
+     "k": false
+    },
+    {
+     "w": "UM",
+     "s": 65,
+     "e": 70,
+     "k": false
+    },
+    {
+     "w": "CARA",
+     "s": 70,
+     "e": 80,
+     "k": false
+    },
+    {
+     "w": "QUE",
+     "s": 80,
+     "e": 88,
+     "k": false
+    },
+    {
+     "w": "JÁ",
+     "s": 88,
+     "e": 93,
+     "k": false
+    },
+    {
+     "w": "ENTENDE",
+     "s": 93,
+     "e": 109,
+     "k": false
+    },
+    {
+     "w": "QUE",
+     "s": 109,
+     "e": 117,
+     "k": false
+    },
+    {
+     "w": "JÁ",
+     "s": 117,
+     "e": 122,
+     "k": false
+    },
+    {
+     "w": "TEM",
+     "s": 122,
+     "e": 127,
+     "k": false
+    },
+    {
+     "w": "TODA",
+     "s": 127,
+     "e": 137,
+     "k": false
+    },
+    {
+     "w": "A",
+     "s": 137,
+     "e": 141,
+     "k": false
+    },
+    {
+     "w": "TÉCNICA",
+     "s": 141,
+     "e": 156,
+     "k": false
+    }
+   ],
+   "text": "ESTÁ EXPLICANDO COMO SE FOSSE PARA UM CARA QUE JÁ ENTENDE QUE JÁ TEM TODA A TÉCNICA"
+  },
+  {
+   "i": 3,
+   "from": 415,
+   "start": 352,
+   "dur": 24,
+   "words": [
+    {
+     "w": "APLICATIVO",
+     "s": 2,
+     "e": 22,
+     "k": false
+    }
+   ],
+   "text": "APLICATIVO"
+  },
+  {
+   "i": 4,
+   "from": 450,
+   "start": 376,
+   "dur": 26,
+   "words": [
+    {
+     "w": "MEU",
+     "s": 2,
+     "e": 9,
+     "k": false
+    },
+    {
+     "w": "QUERIDO",
+     "s": 9,
+     "e": 24,
+     "k": false
+    }
+   ],
+   "text": "MEU QUERIDO"
+  },
+  {
+   "i": 5,
+   "from": 486,
+   "start": 402,
+   "dur": 136,
+   "words": [
+    {
+     "w": "PRA",
+     "s": 2,
+     "e": 7,
+     "k": false
+    },
+    {
+     "w": "VOCÊ",
+     "s": 7,
+     "e": 16,
+     "k": false
+    },
+    {
+     "w": "QUE",
+     "s": 16,
+     "e": 23,
+     "k": false
+    },
+    {
+     "w": "QUER",
+     "s": 23,
+     "e": 32,
+     "k": false
+    },
+    {
+     "w": "O",
+     "s": 32,
+     "e": 36,
+     "k": false
+    },
+    {
+     "w": "MEL",
+     "s": 36,
+     "e": 41,
+     "k": false
+    },
+    {
+     "w": "NA",
+     "s": 41,
+     "e": 45,
+     "k": false
+    },
+    {
+     "w": "CHUPETA",
+     "s": 45,
+     "e": 60,
+     "k": false
+    },
+    {
+     "w": "QUER",
+     "s": 70,
+     "e": 81,
+     "k": false
+    },
+    {
+     "w": "SÓ",
+     "s": 81,
+     "e": 86,
+     "k": false
+    },
+    {
+     "w": "ESCOLHER",
+     "s": 86,
+     "e": 104,
+     "k": false
+    },
+    {
+     "w": "APERTAR",
+     "s": 104,
+     "e": 121,
+     "k": false
+    },
+    {
+     "w": "ENTER",
+     "s": 121,
+     "e": 133,
+     "k": false
+    }
+   ],
+   "text": "PRA VOCÊ QUE QUER O MEL NA CHUPETA QUER SÓ ESCOLHER APERTAR ENTER"
+  },
+  {
+   "i": 6,
+   "from": 661,
+   "start": 538,
+   "dur": 45,
+   "words": [
+    {
+     "w": "VER",
+     "s": 2,
+     "e": 6,
+     "k": false
+    },
+    {
+     "w": "A",
+     "s": 6,
+     "e": 10,
+     "k": false
+    },
+    {
+     "w": "MÁGICA",
+     "s": 10,
+     "e": 21,
+     "k": false
+    },
+    {
+     "w": "ACONTECENDO",
+     "s": 21,
+     "e": 42,
+     "k": false
+    }
+   ],
+   "text": "VER A MÁGICA ACONTECENDO"
+  },
+  {
+   "i": 7,
+   "from": 734,
+   "start": 583,
+   "dur": 59,
+   "words": [
+    {
+     "w": "ESCREVE",
+     "s": 2,
+     "e": 15,
+     "k": false
+    },
+    {
+     "w": "AQUI",
+     "s": 15,
+     "e": 27,
+     "k": false
+    },
+    {
+     "w": "EMBAIXO",
+     "s": 27,
+     "e": 44,
+     "k": false
+    },
+    {
+     "w": "É",
+     "s": 44,
+     "e": 47,
+     "k": false
+    },
+    {
+     "w": "CHIP",
+     "s": 47,
+     "e": 57,
+     "k": false
+    }
+   ],
+   "text": "ESCREVE AQUI EMBAIXO É CHIP"
+  },
+  {
+   "i": 8,
+   "from": 801,
+   "start": 642,
+   "dur": 65,
+   "words": [
+    {
+     "w": "EU",
+     "s": 2,
+     "e": 8,
+     "k": false
+    },
+    {
+     "w": "VOU",
+     "s": 8,
+     "e": 15,
+     "k": false
+    },
+    {
+     "w": "MOSTRAR",
+     "s": 15,
+     "e": 25,
+     "k": false
+    },
+    {
+     "w": "PARA",
+     "s": 25,
+     "e": 32,
+     "k": false
+    },
+    {
+     "w": "VOCÊ",
+     "s": 32,
+     "e": 40,
+     "k": false
+    },
+    {
+     "w": "O",
+     "s": 40,
+     "e": 43,
+     "k": false
+    },
+    {
+     "w": "MEU",
+     "s": 43,
+     "e": 50,
+     "k": false
+    },
+    {
+     "w": "MÉTODO",
+     "s": 50,
+     "e": 62,
+     "k": false
+    }
+   ],
+   "text": "EU VOU MOSTRAR PARA VOCÊ O MEU MÉTODO"
+  },
+  {
+   "i": 9,
+   "from": 875,
+   "start": 707,
+   "dur": 240,
+   "words": [
+    {
+     "w": "E",
+     "s": 2,
+     "e": 9,
+     "k": false
+    },
+    {
+     "w": "É",
+     "s": 9,
+     "e": 16,
+     "k": false
+    },
+    {
+     "w": "O",
+     "s": 16,
+     "e": 22,
+     "k": false
+    },
+    {
+     "w": "MAIS",
+     "s": 22,
+     "e": 43,
+     "k": false
+    },
+    {
+     "w": "BOBO",
+     "s": 52,
+     "e": 65,
+     "k": false
+    },
+    {
+     "w": "MAIS",
+     "s": 65,
+     "e": 77,
+     "k": false
+    },
+    {
+     "w": "SIMPLES",
+     "s": 77,
+     "e": 92,
+     "k": false
+    },
+    {
+     "w": "DE",
+     "s": 92,
+     "e": 98,
+     "k": false
+    },
+    {
+     "w": "FAZER",
+     "s": 98,
+     "e": 112,
+     "k": false
+    },
+    {
+     "w": "DO",
+     "s": 117,
+     "e": 122,
+     "k": false
+    },
+    {
+     "w": "MERCADO",
+     "s": 122,
+     "e": 140,
+     "k": false
+    },
+    {
+     "w": "ATÉ",
+     "s": 149,
+     "e": 157,
+     "k": false
+    },
+    {
+     "w": "SUA",
+     "s": 157,
+     "e": 165,
+     "k": false
+    },
+    {
+     "w": "AVÓ",
+     "s": 165,
+     "e": 174,
+     "k": false
+    },
+    {
+     "w": "DE",
+     "s": 174,
+     "e": 178,
+     "k": false
+    },
+    {
+     "w": "87",
+     "s": 178,
+     "e": 181,
+     "k": false
+    },
+    {
+     "w": "ANOS",
+     "s": 181,
+     "e": 191,
+     "k": false
+    },
+    {
+     "w": "VAI",
+     "s": 191,
+     "e": 199,
+     "k": false
+    },
+    {
+     "w": "CONSEGUIR",
+     "s": 199,
+     "e": 218,
+     "k": false
+    },
+    {
+     "w": "EXECUTAR",
+     "s": 218,
+     "e": 237,
+     "k": false
+    }
+   ],
+   "text": "E É O MAIS BOBO MAIS SIMPLES DE FAZER DO MERCADO ATÉ SUA AVÓ DE 87 ANOS VAI CONSEGUIR EXECUTAR"
+  }
+ ]
+}

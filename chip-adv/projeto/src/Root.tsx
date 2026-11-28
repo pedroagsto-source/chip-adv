@@ -11,6 +11,7 @@ import { F10Estudio, F10_FRAMES } from './f10/F10Estudio';
 import { Aula00, AULA00_FRAMES } from './aulas/Aula00';
 import { Aula01, AULA01_FRAMES } from './aulas/Aula01';
 import { AULAS, TOTAL as TOTAL_AULA } from './aulas/Aulas';
+import { F12Organico, F12_FRAMES } from './f12/F12Organico';
 
 const HOOKS: HookId[] = ['h2', 'h3', 'h4', 'h5'];
 
@@ -23,6 +24,7 @@ export const RemotionRoot = () => (
     <Composition id="F7Ad" component={F7Ad} durationInFrames={F7_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="MotionAd" component={MotionAd} durationInFrames={MOTION_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="F8Ad" component={F8Ad} durationInFrames={F8_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="F12Organico" component={F12Organico} durationInFrames={F12_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="F10Estudio" component={F10Estudio} durationInFrames={F10_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Aula00" component={Aula00} durationInFrames={AULA00_FRAMES} fps={30} width={1920} height={1080} />
     <Composition id="Aula01" component={Aula01} durationInFrames={AULA01_FRAMES} fps={30} width={1920} height={1080} />
