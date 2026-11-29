@@ -171,4 +171,4 @@ Comenta EDITA que eu te mando como começar hoje.
 6. **Celular na mão (SELFIE):** corpo D.
 7. **Carro parado (CARRO):** gancho D2.
 
-**Legenda padrão dos posts:** "Comenta **EDITA** que eu te mando como fazer no seu vídeo 👇 #advocacia #advogados #marketingjuridico #inteligenciaartificial"
+**Legenda padrão dos posts:** "Manda **EDITA** no direct que eu te mando como fazer no seu vídeo 👇 #advocacia #advogados #marketingjuridico #inteligenciaartificial"

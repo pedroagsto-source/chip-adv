@@ -141,8 +141,8 @@ const CartaoFinal = () => {
     <div style={{ position: 'absolute', left: 140, top: 1420, width: 800, height: 270, background: brand.accent, borderRadius: 24,
       transform: `scale(${p})`, boxShadow: '0 0 60px rgba(216,255,60,.5)', display: 'flex', flexDirection: 'column',
       alignItems: 'center', justifyContent: 'center', fontFamily: font.ui, fontWeight: 900, fontSize: 84, color: brand.bg, lineHeight: 1.05 }}>
-      <div>ESCREVE EDITA</div>
-      <div>AQUI EMBAIXO ↓</div>
+      <div>MANDA EDITA</div>
+      <div>NO DIRECT ↓</div>
     </div>
   );
 };
@@ -162,6 +162,7 @@ export const F12Organico = () => {
       <CartaoFinal />
       <Grade />
       <Audio src={staticFile('music/bed.wav')} volume={0.12} />
+      <Sequence from={F12_FRAMES - 102}><Audio src={staticFile('f12/manda_edita.m4a')} /></Sequence>
     </AbsoluteFill>
   );
 };
