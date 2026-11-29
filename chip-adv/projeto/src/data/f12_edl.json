@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "total": 947,
+ "total": 897,
  "chunks": [
   {
    "i": 0,
@@ -271,44 +271,8 @@
   },
   {
    "i": 3,
-   "from": 415,
-   "start": 352,
-   "dur": 24,
-   "words": [
-    {
-     "w": "APLICATIVO",
-     "s": 2,
-     "e": 22,
-     "k": false
-    }
-   ],
-   "text": "APLICATIVO"
-  },
-  {
-   "i": 4,
-   "from": 450,
-   "start": 376,
-   "dur": 26,
-   "words": [
-    {
-     "w": "MEU",
-     "s": 2,
-     "e": 9,
-     "k": false
-    },
-    {
-     "w": "QUERIDO",
-     "s": 9,
-     "e": 24,
-     "k": false
-    }
-   ],
-   "text": "MEU QUERIDO"
-  },
-  {
-   "i": 5,
    "from": 486,
-   "start": 402,
+   "start": 352,
    "dur": 136,
    "words": [
     {
@@ -393,9 +357,9 @@
    "text": "PRA VOCÊ QUE QUER O MEL NA CHUPETA QUER SÓ ESCOLHER APERTAR ENTER"
   },
   {
-   "i": 6,
+   "i": 4,
    "from": 661,
-   "start": 538,
+   "start": 488,
    "dur": 45,
    "words": [
     {
@@ -426,9 +390,9 @@
    "text": "VER A MÁGICA ACONTECENDO"
   },
   {
-   "i": 7,
+   "i": 5,
    "from": 734,
-   "start": 583,
+   "start": 533,
    "dur": 59,
    "words": [
     {
@@ -465,9 +429,9 @@
    "text": "ESCREVE AQUI EMBAIXO É EDITA"
   },
   {
-   "i": 8,
+   "i": 6,
    "from": 801,
-   "start": 642,
+   "start": 592,
    "dur": 65,
    "words": [
     {
@@ -522,9 +486,9 @@
    "text": "EU VOU MOSTRAR PARA VOCÊ O MEU MÉTODO"
   },
   {
-   "i": 9,
+   "i": 7,
    "from": 875,
-   "start": 707,
+   "start": 657,
    "dur": 240,
    "words": [
     {
