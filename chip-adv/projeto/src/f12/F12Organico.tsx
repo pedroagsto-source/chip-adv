@@ -11,7 +11,7 @@ const chunks = edl.chunks as C[];
 export const F12_FRAMES: number = edl.total;
 
 /** Palavras-chave do CHIP ADV: aparecem com pílula verde na legenda. */
-const KEYWORDS = new Set(['CURSO', 'CLAUDE', 'EDITAR', 'CHIP', 'MÁGICA', 'MÉTODO', 'SIMPLES', 'EMBAIXO']);
+const KEYWORDS = new Set(['CURSO', 'CLAUDE', 'EDITAR', 'EDITA', 'MÁGICA', 'MÉTODO', 'SIMPLES', 'EMBAIXO']);
 const clean = (w: string) => w.replace(/[^\p{L}]/gu, '');
 const isKey = (w: string) => KEYWORDS.has(clean(w).toUpperCase());
 
@@ -141,7 +141,7 @@ const CartaoFinal = () => {
     <div style={{ position: 'absolute', left: 140, top: 1420, width: 800, height: 270, background: brand.accent, borderRadius: 24,
       transform: `scale(${p})`, boxShadow: '0 0 60px rgba(216,255,60,.5)', display: 'flex', flexDirection: 'column',
       alignItems: 'center', justifyContent: 'center', fontFamily: font.ui, fontWeight: 900, fontSize: 84, color: brand.bg, lineHeight: 1.05 }}>
-      <div>ESCREVE CHIP</div>
+      <div>ESCREVE EDITA</div>
       <div>AQUI EMBAIXO ↓</div>
     </div>
   );
