@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "total": 897,
+ "total": 906,
  "chunks": [
   {
    "i": 0,
@@ -393,45 +393,41 @@
    "i": 5,
    "from": 734,
    "start": 533,
-   "dur": 59,
+   "dur": 68,
    "words": [
     {
-     "w": "ESCREVE",
-     "s": 2,
-     "e": 15,
-     "k": false
-    },
-    {
-     "w": "AQUI",
-     "s": 15,
-     "e": 27,
-     "k": false
-    },
-    {
-     "w": "EMBAIXO",
-     "s": 27,
-     "e": 44,
-     "k": false
-    },
-    {
-     "w": "É",
-     "s": 44,
-     "e": 47,
+     "w": "MANDA",
+     "s": 0,
+     "e": 16,
      "k": false
     },
     {
      "w": "EDITA",
-     "s": 47,
-     "e": 57,
+     "s": 16,
+     "e": 38,
+     "k": true
+    },
+    {
+     "w": "NO",
+     "s": 38,
+     "e": 52,
      "k": false
+    },
+    {
+     "w": "DIRECT",
+     "s": 52,
+     "e": 66,
+     "k": true
     }
    ],
-   "text": "ESCREVE AQUI EMBAIXO É EDITA"
+   "text": "MANDA EDITA NO DIRECT",
+   "mute": true,
+   "audio": "f12/manda_meio.m4a"
   },
   {
    "i": 6,
    "from": 801,
-   "start": 592,
+   "start": 601,
    "dur": 65,
    "words": [
     {
@@ -488,7 +484,7 @@
   {
    "i": 7,
    "from": 875,
-   "start": 657,
+   "start": 666,
    "dur": 240,
    "words": [
     {

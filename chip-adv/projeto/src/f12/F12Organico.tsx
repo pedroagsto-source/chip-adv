@@ -7,7 +7,7 @@ import edl from '../data/f12_edl.json';
 
 type W = { w: string; s: number; e: number; k: boolean };
 type C = { i: number; from: number; start: number; dur: number; words: W[]; text: string };
-const chunks = edl.chunks as C[];
+const chunks = edl.chunks as (C & { mute?: boolean; audio?: string })[];
 export const F12_FRAMES: number = edl.total;
 
 /** Palavras-chave do CHIP ADV: aparecem com pílula verde na legenda. */
@@ -56,8 +56,9 @@ const Base = () => (
   <>
     {chunks.map((c) => (
       <Sequence key={c.i} from={c.start} durationInFrames={c.dur} layout="none">
+        {c.audio && <Audio src={staticFile(c.audio)} />}
         <AbsoluteFill>
-          <OffthreadVideo src={staticFile('f12/fala.mov')} trimBefore={c.from} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+          <OffthreadVideo src={staticFile('f12/fala.mov')} trimBefore={c.from} muted={!!c.mute} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
         </AbsoluteFill>
       </Sequence>
     ))}
