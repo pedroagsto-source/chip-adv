@@ -220,7 +220,7 @@ const Cta = () => {
         </div>); })}
     </div>
     {g >= T.saiba - 4 && <div style={{ position: 'absolute', left: 0, right: 0, top: 1330, display: 'flex', justifyContent: 'center' }}>
-      <div style={{ background: brand.accent, color: brand.bg, fontFamily: font.ui, fontWeight: 900, fontSize: 64, padding: '30px 66px', borderRadius: 999, transform: `scale(${kb * press})`, boxShadow: `0 20px 60px ${brand.accent}66` }}>{tx('Saiba mais →', 'Más información →')}</div>
+      <div style={{ background: brand.accent, color: brand.bg, fontFamily: font.ui, fontWeight: 900, fontSize: 64, padding: '30px 66px', borderRadius: 999, transform: `scale(${kb * press})`, boxShadow: `0 20px 60px ${brand.accent}66` }}>{tx('Manda EDITA no direct →', 'Manda EDITA por el direct →')}</div>
     </div>}
     {g >= T.saiba - 6 && <svg width={100} height={100} viewBox="0 0 24 24" style={{ position: 'absolute', left: cx, top: cy }}><path d="M4 2l16 9-7 2-3 7z" fill="#fff" stroke="#111" strokeWidth={1.3} strokeLinejoin="round" /></svg>}
   </AbsoluteFill>;

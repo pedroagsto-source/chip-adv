@@ -98,7 +98,7 @@ const Cta = () => {
     <AbsoluteFill style={{ justifyContent: 'center', alignItems: 'center', fontFamily: font.ui, textAlign: 'center' }}>
       <div style={{ fontWeight: 900, fontSize: 96, letterSpacing: 2, transform: `scale(${pop(f, fps)})` }}>CHIP <span style={{ color: brand.accent }}>{tx('ADV', 'ABOGADO')}</span></div>
       <div style={{ marginTop: 30, fontWeight: 900, fontSize: 104, lineHeight: 1.05, letterSpacing: -3, opacity: pop(f, fps, 8) }}>{tx('Você fala.', 'Tú hablas.')}<br />{tx('O CHIP ADV ', 'El CHIP ')}<span style={{ fontFamily: font.serif, fontStyle: 'italic', fontWeight: 400, color: brand.accent }}>edita.</span></div>
-      <div style={{ marginTop: 80, background: brand.accent, color: brand.bg, fontWeight: 900, fontSize: 64, padding: '34px 70px', borderRadius: 999, transform: `scale(${pop(f, fps, 18) * press})`, boxShadow: `0 20px 60px ${brand.accent}55` }}>{tx('Saiba mais →', 'Más información →')}</div>
+      <div style={{ marginTop: 80, background: brand.accent, color: brand.bg, fontWeight: 900, fontSize: 64, padding: '34px 70px', borderRadius: 999, transform: `scale(${pop(f, fps, 18) * press})`, boxShadow: `0 20px 60px ${brand.accent}55` }}>{tx('Manda EDITA no direct →', 'Manda EDITA por el direct →')}</div>
       <div style={{ marginTop: 30, fontWeight: 600, fontSize: 38, color: brand.muted, opacity: pop(f, fps, 26) }}>{tx('Garantia de 7 dias', 'Garantía de 7 días')}</div>
       {f >= 30 && <svg width={110} height={110} viewBox="0 0 24 24" style={{ position: 'absolute', left: cx, top: cy }}><path d="M4 2l16 9-7 2-3 7z" fill="#fff" stroke="#111" strokeWidth={1.3} strokeLinejoin="round" /></svg>}
       <Sequence from={click} durationInFrames={20}><Audio src={staticFile('sfx/click.wav')} volume={0.6} /></Sequence>

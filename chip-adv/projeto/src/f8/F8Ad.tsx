@@ -117,7 +117,7 @@ const Chip: React.FC<P> = ({ g, a }) => { const itens = ['Cortes', 'Legenda', 'Z
 const Cta: React.FC<P> = ({ a }) => { const s = W(18, 'saiba'), doc = W(19, 'documentinho'), mag = W(20, 'mágica'); const click = s + 8, press = a >= click && a < click + 6 ? .92 : 1;
   const cx = L(a, [s - 10, click - 1], [900, 640]), cy = L(a, [s - 10, click - 1], [1560, 1330]); const t0 = (a - mag) / FPS;
   return <><Palco a={a} />
-    {a >= s - 4 && <div style={{ position: 'absolute', left: 0, right: 0, top: 1260, display: 'flex', justifyContent: 'center' }}><div style={{ background: G, color: DK, fontFamily: font.ui, fontWeight: 900, fontSize: 64, padding: '30px 70px', borderRadius: 999, boxShadow: '0 0 60px rgba(61,255,122,.7)', transform: `scale(${pop(a, s - 4) * press * (1 + .04 * Math.sin(a / 3))})` }}>Saiba mais →</div></div>}
+    {a >= s - 4 && <div style={{ position: 'absolute', left: 0, right: 0, top: 1260, display: 'flex', justifyContent: 'center' }}><div style={{ background: G, color: DK, fontFamily: font.ui, fontWeight: 900, fontSize: 64, padding: '30px 70px', borderRadius: 999, boxShadow: '0 0 60px rgba(61,255,122,.7)', transform: `scale(${pop(a, s - 4) * press * (1 + .04 * Math.sin(a / 3))})` }}>Manda EDITA no direct →</div></div>}
     {a >= s - 10 && a < click + 20 && <svg width={100} height={100} viewBox="0 0 24 24" style={{ position: 'absolute', left: cx, top: cy }}><path d="M4 2l16 9-7 2-3 7z" fill="#fff" stroke="#111" strokeWidth={1.3} /></svg>}
     {a >= doc && <Arquivo x={250} y={220} t="CHIP_ADV.md" sub="prompt mestre · 17 efeitos" k={pop(a, doc)} />}
     {a >= mag && <>{Array.from({ length: 30 }).map((_, j) => { const ang = random(`m${j}`) * Math.PI * 2, r = 80 + 700 * t0 * (.4 + random(`r${j}`));

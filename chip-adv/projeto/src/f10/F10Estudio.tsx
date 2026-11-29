@@ -77,7 +77,7 @@ const Cta = () => {
       <div style={{ fontFamily: font.ui, fontWeight: 900, fontSize: 96, color: brand.ink, letterSpacing: '-.02em' }}>CHIP <span style={{ color: A }}>ADV</span></div>
       <div style={{ fontFamily: font.serif, fontStyle: 'italic', fontSize: 64, color: brand.ink, marginTop: 4 }}>Você escolhe. A IA edita.</div>
       <div style={{ display: 'inline-block', marginTop: 34, fontFamily: font.ui, fontWeight: 900, fontSize: 46, background: A, color: '#111', borderRadius: 999, padding: '22px 54px', transform: `scale(${pul})`,
-        boxShadow: '0 0 60px rgba(216,255,60,.45)' }}>Toque em Saiba mais →</div>
+        boxShadow: '0 0 60px rgba(216,255,60,.45)' }}>Manda EDITA no direct →</div>
     </div>
   </AbsoluteFill>;
 };

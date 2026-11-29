@@ -203,7 +203,7 @@ const Cta = () => {
   return <AbsoluteFill>
     {[0, 1, 2].map((i) => <div key={i} style={{ position: 'absolute', left: 0, right: 0, top: 1060 + i * 70, textAlign: 'center', fontSize: 70, color: brand.accent, opacity: 0.35 + 0.65 * Math.abs(Math.sin((g - i * 4) / 6)), fontWeight: 900 }}>↓</div>)}
     <div style={{ position: 'absolute', left: 0, right: 0, top: 1300, display: 'flex', justifyContent: 'center' }}>
-      <div style={{ background: brand.accent, color: brand.bg, fontFamily: font.ui, fontWeight: 900, fontSize: 70, padding: '32px 70px', borderRadius: 999, transform: `scale(${pop(g, fps, S(8)) * press * pulso})`, boxShadow: `0 0 0 8px ${brand.bg}, 0 0 60px ${brand.accent}` }}>{tx('Saiba mais →', 'Más información →')}</div>
+      <div style={{ background: brand.accent, color: brand.bg, fontFamily: font.ui, fontWeight: 900, fontSize: 70, padding: '32px 70px', borderRadius: 999, transform: `scale(${pop(g, fps, S(8)) * press * pulso})`, boxShadow: `0 0 0 8px ${brand.bg}, 0 0 60px ${brand.accent}` }}>{tx('Manda EDITA no direct →', 'Manda EDITA por el direct →')}</div>
     </div>
     {g >= T.saiba - 4 && <svg width={110} height={110} viewBox="0 0 24 24" style={{ position: 'absolute', left: cx, top: cy }}><path d="M4 2l16 9-7 2-3 7z" fill="#fff" stroke="#111" strokeWidth={1.3} strokeLinejoin="round" /></svg>}
   </AbsoluteFill>;

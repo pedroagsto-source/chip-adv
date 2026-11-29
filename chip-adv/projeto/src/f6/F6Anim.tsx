@@ -191,7 +191,7 @@ const Cta = () => {
       <div style={{ fontWeight: 900, fontSize: 92, color: brand.ink, letterSpacing: -3, marginTop: 6 }}>{tx('Seja o de ', 'Sé el de ')}<span style={{ fontFamily: font.serif, fontStyle: 'italic', fontWeight: 400, color: brand.accent }}>{tx('baixo', 'abajo')}</span>.</div>
     </div>
     <div style={{ position: 'absolute', top: 1300, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 18 }}>
-      <div style={{ background: brand.accent, color: brand.bg, fontWeight: 900, fontSize: 64, padding: '30px 66px', borderRadius: 999, transform: `scale(${pop(g, fps, a + 10) * press})`, boxShadow: `0 20px 60px ${brand.accent}66` }}>{tx('Saiba mais →', 'Más información →')}</div>
+      <div style={{ background: brand.accent, color: brand.bg, fontWeight: 900, fontSize: 64, padding: '30px 66px', borderRadius: 999, transform: `scale(${pop(g, fps, a + 10) * press})`, boxShadow: `0 20px 60px ${brand.accent}66` }}>{tx('Manda EDITA no direct →', 'Manda EDITA por el direct →')}</div>
       <div style={{ fontWeight: 600, fontSize: 34, color: '#9C9CA6', opacity: pop(g, fps, a + 18) }}>{tx('Ela edita. Você advoga.', 'Ella edita. Tú ejerces.')}</div>
     </div>
     {g >= 630 && <svg width={100} height={100} viewBox="0 0 24 24" style={{ position: 'absolute', left: cx, top: cy }}><path d="M4 2l16 9-7 2-3 7z" fill="#fff" stroke="#111" strokeWidth={1.3} strokeLinejoin="round" /></svg>}
