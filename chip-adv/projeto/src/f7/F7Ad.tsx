@@ -29,6 +29,8 @@ const CH: C[] = RAW.map(([a, b, text, keys], i) => {
   const dur = b - a, words = palavras(text, keys, t, dur);
   const c = { i, from: a, start: t, dur, words }; t += dur; return c;
 });
+/** Chunk do "Clica em Saiba Mais": a voz é trocada pelo áudio gravado "Manda, edita no direct." (só pt). */
+const MANDA_I = CH.findIndex((c) => c.words.some((w) => w.w === 'Clica' || w.w === 'Clica,'));
 const ES_W = porTrecho('f7', CH);
 const CH_ES: C[] = CH.map((c) => ({ ...c, words: ES_W[c.i] }));
 export const F7_FRAMES = t;
@@ -74,7 +76,7 @@ const Base = () => {
   return <AbsoluteFill style={{ overflow: 'hidden' }}>
     <AbsoluteFill style={{ transform: `translate(${c.x}px, ${c.y}px) scale(${c.s})`, transformOrigin: `50% ${c.oy}%`, filter: c.filter }}>
       {CH.map((x) => <Sequence key={x.i} from={x.start} durationInFrames={x.dur} layout="none">
-        <AbsoluteFill><OffthreadVideo src={staticFile('f7/carro.mp4')} trimBefore={x.from} muted={mudo} style={{ width: '100%', height: '100%' }} /></AbsoluteFill>
+        <AbsoluteFill><OffthreadVideo src={staticFile('f7/carro.mp4')} trimBefore={x.from} muted={mudo || x.i === MANDA_I} style={{ width: '100%', height: '100%' }} /></AbsoluteFill>
       </Sequence>)}
     </AbsoluteFill>
     {/* tinta vermelha no "cansado" */}
@@ -239,6 +241,7 @@ export const F7Ad = ({ lang = 'pt' }: { lang?: Lang }) => (
     <Grade />
     {SFX.map(([f, n, v], i) => <Sequence key={i} from={Math.max(0, Math.round(f))} durationInFrames={50} layout="none"><Audio src={staticFile(`sfx/${n}.wav`)} volume={v} /></Sequence>)}
     {lang === 'es' && <Audio src={staticFile(VOZ_ES.f7)} />}
+    {lang !== 'es' && MANDA_I >= 0 && <Sequence from={CH[MANDA_I].start} layout="none"><Audio src={staticFile('manda/manda_meio.m4a')} /></Sequence>}
     <Audio src={staticFile('music/bed.wav')} volume={(f) => L(f, [0, 6, F7_FRAMES - 15, F7_FRAMES], [0, 0.16, 0.16, 0])} />
   </AbsoluteFill></LangCtx.Provider>
 );

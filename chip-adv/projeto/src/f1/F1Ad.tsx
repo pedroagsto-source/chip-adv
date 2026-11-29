@@ -31,6 +31,8 @@ const CH: C[] = RAW.map(([clip, a, b, text, keys], i) => {
 const ES_W = porTrecho('f1', CH);
 const CH_ES: C[] = CH.map((c) => ({ ...c, words: ES_W[c.i] }));
 export const F1_FRAMES = t;
+/** Chunk do "Toca em Saiba Mais": a voz é trocada pelo áudio gravado "Manda, edita no direct." (só pt). */
+const MANDA_I = CH.findIndex((c) => c.words.some((w) => w.w === 'Toca'));
 export type Fundo = 'original' | 'escritorio';
 const S = (i: number) => CH[i].start, E = (i: number) => CH[i].start + CH[i].dur;
 const wf = (i: number, w: string) => (CH[i].words.find((x) => x.w.toLowerCase().startsWith(w)) || CH[i].words[0]).g;
@@ -73,8 +75,8 @@ const Base = ({ fundo }: { fundo: Fundo }) => {
         {CH.map((x) => (
           <Sequence key={x.i} from={x.start} durationInFrames={x.dur} layout="none">
             {fundo === 'escritorio'
-              ? <><AbsoluteFill><Recorte c={x} /></AbsoluteFill><Audio src={staticFile(`f1/${x.clip}.mp4`)} trimBefore={x.from} volume={mudo ? 0 : 1} /></>
-              : <AbsoluteFill><OffthreadVideo src={staticFile(`f1/${x.clip}.mp4`)} trimBefore={x.from} muted={mudo} style={{ width: '100%', height: '100%' }} /></AbsoluteFill>}
+              ? <><AbsoluteFill><Recorte c={x} /></AbsoluteFill><Audio src={staticFile(`f1/${x.clip}.mp4`)} trimBefore={x.from} volume={mudo || x.i === MANDA_I ? 0 : 1} /></>
+              : <AbsoluteFill><OffthreadVideo src={staticFile(`f1/${x.clip}.mp4`)} trimBefore={x.from} muted={mudo || x.i === MANDA_I} style={{ width: '100%', height: '100%' }} /></AbsoluteFill>}
           </Sequence>
         ))}
       </AbsoluteFill>
@@ -254,6 +256,7 @@ export const F1Ad = ({ fundo = 'original', lang = 'pt' }: { fundo?: Fundo; lang?
     <Grade />
     {SFX.map(([f, n, v], i) => <Sequence key={i} from={Math.round(f)} durationInFrames={50} layout="none"><Audio src={staticFile(`sfx/${n}.wav`)} volume={v} /></Sequence>)}
     {lang === 'es' && <Audio src={staticFile(VOZ_ES.f1)} />}
+    {lang !== 'es' && MANDA_I >= 0 && <Sequence from={CH[MANDA_I].start} layout="none"><Audio src={staticFile('manda/manda_meio.m4a')} /></Sequence>}
     <Audio src={staticFile('music/bed.wav')} volume={(f) => interpolate(f, [0, 6, F1_FRAMES - 15, F1_FRAMES], [0, 0.16, 0.16, 0], clamp)} />
   </AbsoluteFill></LangCtx.Provider>
 );
