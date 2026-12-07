@@ -2,7 +2,7 @@ import { Composition } from 'remotion';
 import { ChipAdv } from './ChipAdv';
 import { AdVariant, BODY_FRAMES, COLD, HookId } from './AdVariants';
 import { TOTAL } from './lib';
-import { MotionAd, MOTION_FRAMES, MOTION_FRAMES_ES, VARIANTS } from './MotionAd';
+import { MotionAd, MOTION_FRAMES, MOTION_FRAMES_ES, VARIANTS, VARIANT_FACE } from './MotionAd';
 import { F1Ad, F1_FRAMES } from './f1/F1Ad';
 import { F6Anim, F6_FRAMES, F6_FRAMES_ES } from './f6/F6Anim';
 import { F7Ad, F7_FRAMES } from './f7/F7Ad';
@@ -23,6 +23,7 @@ export const RemotionRoot = () => (
     <Composition id="F6Anim" component={F6Anim} durationInFrames={F6_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="F7Ad" component={F7Ad} durationInFrames={F7_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="MotionAd" component={MotionAd} durationInFrames={MOTION_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="F5face" component={MotionAd} defaultProps={{ v: VARIANT_FACE }} durationInFrames={MOTION_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="F5v01" component={MotionAd} defaultProps={{ v: VARIANTS[0] }} durationInFrames={MOTION_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="F5v02" component={MotionAd} defaultProps={{ v: VARIANTS[1] }} durationInFrames={MOTION_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="F5v03" component={MotionAd} defaultProps={{ v: VARIANTS[2] }} durationInFrames={MOTION_FRAMES} fps={30} width={1080} height={1920} />
