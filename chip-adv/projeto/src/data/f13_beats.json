@@ -1,0 +1,89 @@
+{
+ "beats": [
+  {
+   "i": 0,
+   "start": 0,
+   "dur": 53,
+   "audio": "f13/n00.mp3",
+   "sec": 1.41
+  },
+  {
+   "i": 1,
+   "start": 53,
+   "dur": 91,
+   "audio": "f13/n01.mp3",
+   "sec": 2.69
+  },
+  {
+   "i": 2,
+   "start": 144,
+   "dur": 62,
+   "audio": "f13/n02.mp3",
+   "sec": 1.72
+  },
+  {
+   "i": 3,
+   "start": 206,
+   "dur": 98,
+   "audio": "f13/n03.mp3",
+   "sec": 2.93
+  },
+  {
+   "i": 4,
+   "start": 304,
+   "dur": 108,
+   "audio": "f13/n04.mp3",
+   "sec": 3.24
+  },
+  {
+   "i": 5,
+   "start": 412,
+   "dur": 65,
+   "audio": "f13/n05.mp3",
+   "sec": 1.8
+  },
+  {
+   "i": 6,
+   "start": 477,
+   "dur": 79,
+   "audio": "f13/n06.mp3",
+   "sec": 2.27
+  },
+  {
+   "i": 7,
+   "start": 556,
+   "dur": 79,
+   "audio": "f13/n07.mp3",
+   "sec": 2.27
+  },
+  {
+   "i": 8,
+   "start": 635,
+   "dur": 74,
+   "audio": "f13/n08.mp3",
+   "sec": 2.12
+  },
+  {
+   "i": 9,
+   "start": 709,
+   "dur": 132,
+   "audio": "f13/n09.mp3",
+   "sec": 4.05
+  },
+  {
+   "i": 10,
+   "start": 841,
+   "dur": 108,
+   "audio": "f13/n10.mp3",
+   "sec": 3.24
+  },
+  {
+   "i": 11,
+   "start": 949,
+   "dur": 115,
+   "audio": "f13/n11.mp3",
+   "sec": 3.47
+  }
+ ],
+ "total": 1064
+}
